@@ -20,7 +20,8 @@ jobs:
         - name: check file exist
           run: test -f index.html
 
+          
         - name: check file exist
-          run: test -f script.jss
+          run: test -f script.js
 
 
