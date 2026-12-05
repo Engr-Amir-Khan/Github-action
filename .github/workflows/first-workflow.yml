@@ -11,7 +11,8 @@ jobs:
   inspect:
     name: Inspect source code
     runs-on: ubuntu-latest
-
+    
+    steps:
 
       - name: check the file exists
         run: |
