@@ -3,7 +3,13 @@ name: CI Basic
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
+      - test
+
+  pull_request: 
+      - main
+      - test
 
   workflow_dispatch:
 
