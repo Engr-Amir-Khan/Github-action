@@ -37,6 +37,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: checkout repositories
+        run: actions/checkout@v6
+
       - name: Check Git version
         run: git --version
 
