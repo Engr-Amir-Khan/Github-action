@@ -8,7 +8,7 @@ on:
 
 jobs:
   inspect:
-    - name: inspect source code
+      name: inspect source code
       runs-on: ubuntu-latest
 
 
