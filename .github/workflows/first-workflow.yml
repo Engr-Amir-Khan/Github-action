@@ -16,10 +16,9 @@ jobs:
       - name: check the file exists
         run: |
           
-          if [ -f first.html ]; then
-              
-             echo "file exist"
-             exit 0
+          if [ -f first.html ]; then      
+              echo "file exist"
+              exit 0
           else 
               echo "does not exist"
               exit 1
