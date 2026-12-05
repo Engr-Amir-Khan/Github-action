@@ -3,6 +3,8 @@ name: CI Basic
 
 on:
   push:
+    branches: [main]
+
     workflow_dispatch:
 
 jobs:
@@ -11,8 +13,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: First step
-        run: echo "Hello amir khan"
+      - name: check the file exists
+        run: test -f first.htm
 
       - name: Show current directory
         run: ls -la
