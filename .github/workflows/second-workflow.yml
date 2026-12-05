@@ -1,0 +1,26 @@
+name:CI/CD
+
+on:
+  push:
+    branches: [main]
+
+  workflow_dispatch:
+
+jobs:
+  inspect:
+    - name: inspect source code
+      runs-on: ubuntu-latest
+
+
+      steps:
+
+        - name: checkout respository
+          uses: actions/checkout@v6
+
+        - name: check file exist
+          run: test -f index.html
+
+        - name: check file exist
+          run: test -f script.jss
+
+
