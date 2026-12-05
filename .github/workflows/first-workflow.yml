@@ -14,7 +14,7 @@ jobs:
 
     steps:
       - name: check the file exists
-        run: test -f index.htm
+        run: test -f index.html
 
       - name: Show current directory
         run: ls -la
