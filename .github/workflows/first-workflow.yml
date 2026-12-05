@@ -40,6 +40,8 @@ jobs:
       - name: Check Git version
         run: git --version
 
+      - name: checkin the syntax
+        run: node --check script.js
 
 
 
