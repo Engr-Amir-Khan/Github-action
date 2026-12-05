@@ -14,7 +14,16 @@ jobs:
 
     steps:
       - name: check the file exists
-        run: test -f first.html
+        run: |
+          
+          if [ -f first.html ]; then
+              
+             echo "file exist"
+             exit 0
+          else 
+              echo "does not exist"
+              exit 1
+          fi
 
       - name: Show current directory
         run: ls -la
