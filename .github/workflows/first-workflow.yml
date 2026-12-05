@@ -20,7 +20,7 @@ jobs:
       - name: check the file exists
         run: |
           
-          if [ -f first.htm ]; then      
+          if [ -f first.html ]; then      
               echo "file exist"
               exit 0
           else 
