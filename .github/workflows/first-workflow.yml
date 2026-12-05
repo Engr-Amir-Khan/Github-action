@@ -5,6 +5,11 @@ on:
 
   workflow_dispatch:
 
+
+  permission:
+    contents: read
+
+
   jobs:
     inspect:
 
