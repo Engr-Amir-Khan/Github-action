@@ -29,7 +29,6 @@ jobs:
         run: ls -la
 
   amir-job:
-    needs: [Inspect source code]
     name: Amir Job
     runs-on: ubuntu-latest
 
