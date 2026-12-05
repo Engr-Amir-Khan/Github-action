@@ -1,0 +1,28 @@
+name: CI Basic
+on:
+  push:
+    branches: [main]
+
+  workflow_dispatch:
+
+  jobs:
+    inspect:
+
+      name: Inspect source code
+      runs-on: ubuntu-latest
+
+      steps:
+        - name: "First step"
+          run:  echo "Hello amir khan"
+
+        - name: show current directories
+          run: ls -la
+
+     amir-job:
+
+       - name: check git version
+         run: git --version
+
+
+
+
